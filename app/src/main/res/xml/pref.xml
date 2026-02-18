@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+	xmlns:android="http://schemas.android.com/apk/res/android">
+	
+	<PreferenceCategory
+		android:key="catContact"
+		android:title="@string/pref_catContact_title"
+		android:summary="@string/pref_catContact_summary">
+		<CheckBoxPreference
+			android:key="autoDetectChangePhoto"
+			android:title="@string/pref_autoDetectChangePhoto_title"
+			android:summary="@string/pref_autoDetectChangePhoto_summary">
+		</CheckBoxPreference>
+		<EditTextPreference
+			android:inputType="numberDecimal"
+			android:key="timeShowContact"
+			android:title="@string/pref_timeShowContact_title"
+			android:summary="@string/pref_timeShowContact_summary"
+			android:defaultValue="10">
+		</EditTextPreference>
+	</PreferenceCategory>
+<!--
+	<PreferenceCategory
+		android:key="catContactsImport"
+		android:title="@string/pref_catContactsImport_title"
+		android:summary="@string/pref_catContactsImport_summary">
+		<CheckBoxPreference
+			android:key="isReplaceExistingContactsImport"
+			android:title="@string/pref_isReplaceExistingContactsImport_title"
+			android:summary="@string/pref_isReplaceExistingContactsImport_summary">
+		</CheckBoxPreference>
+	</PreferenceCategory> -->
+<!--
+	<PreferenceCategory
+		android:key="catMacros"
+		android:title="@string/pref_macros_catMacros_title"
+		android:summary="@string/pref_macros_catMacros_summary">
+		<CheckBoxPreference
+			android:key="macrosIsWork"
+			android:title="@string/pref_macros_isWork_title"
+			android:summary="@string/pref_macros_isWork_summary">
+		</CheckBoxPreference>
+		<Preference android:key="macrosTime"
+			android:persistent="false"
+			android:title="@string/pref_macros_time_title"
+			android:summary="@string/pref_macros_time_summarry"
+			android:dependency="macrosIsWork">
+		</Preference>
+		<CheckBoxPreference
+			android:key="macrosRep"
+			android:title="@string/pref_macros_rep_title"
+			android:summary="@string/pref_macros_rep_summarry"
+			android:dependency="macrosIsWork">
+		</CheckBoxPreference>
+		<Preference android:key="macrosName"
+			android:persistent="false"
+			android:title="@string/pref_macros_name_title"
+			android:summary="@string/pref_macros_name_summarry"
+			android:dependency="macrosIsWork">
+		</Preference>
+	</PreferenceCategory>
+-->
+</PreferenceScreen>

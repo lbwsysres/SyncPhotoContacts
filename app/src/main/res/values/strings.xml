@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SyncPhotoContacts</string>
+	<string name="app_name_main">SyncPhotoContacts</string>
+	<string name="app_name_macros">Макрос</string>
+	<string name="app_name_setting">Настройки</string>
+
+	<string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+	
+	
+	<!-- Menu -->
+	<string name="menu_main_search">Поиск</string>
+	<string name="menu_main_run">Запуск</string>
+	<string name="menu_main_filter">Фильтр</string>
+	
+	<string name="menu_main_setting">Настройки</string>
+	<string name="menu_main_about">О программе</string>
+	
+	<string name="menu_filter">Фильтр</string>
+	<string name="menu_filter_all_contact">Все контакты</string>
+	<string name="menu_filter_all_photo">Все с фото</string>
+	<string name="menu_filter_big_photo">Большое фото</string>
+	<string name="menu_filter_small_photo">Малое фото</string>
+	<string name="menu_filter_no_photo">Без фото</string>
+	<string name="menu_filter_yes_ringtone">С мелодией</string>
+	<string name="menu_filter_no_ringtone">Без мелодии</string>
+
+	<string name="menu_select">Выбор</string>
+	<string name="menu_select_all">Выбрать все</string>
+	<string name="menu_select_clear">Очистить</string>
+	<string name="menu_select_invert">Инверсия</string>
+
+	<string name="menu_sort_alphabet">По имени</string>
+	<string name="menu_sort_photo">По размеру фото</string>
+
+
+	<string name="menu_run_sync">Синхронизация</string>
+	<string name="menu_export">Экспорт....</string>
+	<string name="menu_run_export_photo">Фото</string>
+	<string name="menu_run_export_vcf">vCard (vcf)</string>
+	<string name="menu_run_export_ringtone">Мелодия</string>
+	<string name="menu_run_export_calllog">Звонки</string>
+	<string name="menu_run_export_smslog">СМС</string>
+	<string name="menu_import">Импорт....</string>
+	<string name="menu_run_import_photo">Фото</string>
+	<string name="menu_run_import_vcf">vCard (vcf)</string>
+	<string name="menu_run_import_ringtone">Мелодия</string>
+	<string name="menu_set">Установить....</string>
+	<string name="menu_run_set_photo">Фото</string>
+	<string name="menu_run_set_ringtone">Мелодия</string>
+	<string name="menu_del">Удалить....</string>
+	<string name="menu_run_del_photo">Фото</string>
+	<string name="menu_run_del_ringtone">Мелодия</string>
+	<string name="menu_run_run_macros">Запуск макроса</string>
+	
+	<string name="no_contact">Нет контактов !!!</string>
+	<string name="no_contact_select">Нет выбранных контактов !!!</string>
+	<!-- *********************************************************************** -->
+	<string name="service_string_query">Запустить сервис %1$s</string>
+	<string name="service_string_isrun">Сервис %1$s выполняется</string>
+	<string name="service_string_done">Сервис %1$s выполнен</string>
+	<string name="service_string_stop">Остановить %1$s</string>
+	
+	<string name="service_name_sync">cинхронизация</string>
+	
+	<string name="service_name_exp_photo">экспорт фото</string>
+	<string name="service_name_exp_vcf">экспорт VCF</string>
+	<string name="service_name_exp_ringtone">экспорт мелодии</string>
+	<string name="service_name_exp_calllog">экспорт звонки</string>
+	<string name="service_name_exp_smslog">экспорт СМС</string>
+	
+	<string name="service_name_imp_photo">импорт фото</string>
+	<string name="service_name_imp_vcf">импорт VCF</string>
+	<string name="service_name_imp_ringtone">импорт мелодии</string>
+	
+	<string name="service_name_set_photo">устанновка фото</string>
+	<string name="service_name_del_photo">удаление фото</string>
+	
+	<string name="service_name_set_ringtone">устанновка мелодии</string>
+	<string name="service_name_del_ringtone">удаление мелодии</string>
+	
+	<string name="sorry_pro_version">Доступно в ПРО версии</string>
+	
+	<!-- *********************************************************************** -->
+	<!--<string name="service_sync_query">Запустить синхронизацию \n Выбранно</string>
+	<string name="service_sync_is_run">Синхронизации запущена !!!</string>
+	<string name="service_sync_done">Синхронизации выполнена</string>
+	<string name="service_sync">Синхронизации</string>
+	<string name="service_sync_stop">Остановить синхронизацию</string>-->
+	
+	<!--<string name="service_exp_photo_query">Запустить експорт фото \n Выбранно</string>
+	<string name="service_exp_photo_is_run">Экспорт фото запущен !!!</string>
+	<string name="service_exp_photo_done">Экспорт фото выполнен</string>
+	<string name="service_exp_photo">Экспорт фото</string>
+	<string name="service_exp_photo_stop">Остановить экспорт фото</string>-->
+	
+	<!--<string name="service_exp_vcf_query">Запустить експорт VCF \n Выбранно</string>
+	<string name="service_exp_vcf_is_run">Экспорт VCF !!!</string>
+	<string name="service_exp_vcf_done">Экспорт VCF выполнен</string>
+	<string name="service_exp_vcf">Экспорт VCF</string>
+	<string name="service_exp_vcf_stop">Остановить экспорт VCF</string>-->
+	
+	<!--<string name="service_imp_photo_query">Запустить импорт фото \n Выбранно</string>
+	<string name="service_imp_photo_is_run">Импорт фото запущен !!!</string>
+	<string name="service_imp_photo_done">Импорт фото выполнен</string>
+	<string name="service_imp_photo">Импорт фото</string>
+	<string name="service_imp_photo_stop">Остановить импорт фото</string>-->
+	
+	<!--<string name="service_imp_vcf_query">Запустить импорт VCF \n Выбранно</string>
+	<string name="service_imp_vcf_is_run">Импорт VCF !!!</string>
+	<string name="service_imp_vcf_done">Импорт VCF выполнен</string>
+	<string name="service_imp_vcf">Импорт VCF</string>
+	<string name="service_imp_vcf_stop">Остановить импорт VCF</string>-->
+	<string name="service_imp_vcf_account_phone">"Только телефон, без синхронизации"</string>
+	
+	<!--<string name="service_batch_photo_query">Запустить установку фото \n Выбранно</string>
+	<string name="service_batch_photo_is_run">Установка фото запущена !!!</string>
+	<string name="service_batch_photo_done">Установка фото выполнена</string>
+	<string name="service_batch_photo">Установка фото</string>
+	<string name="service_batch_photo_stop">Остановить установку фото</string>-->
+	
+	<!--<string name="service_ringtone_query">Запустить установку мелодии \n Выбранно</string>
+	<string name="service_ringtone_is_run">Установка мелодии запущена !!!</string>
+	<string name="service_ringtone_done">Установка мелодии выполнена</string>
+	<string name="service_ringtone">Установка мелодии</string>
+	<string name="service_ringtone_stop">Остановить установку мелодии</string>-->
+	
+	<!--<string name="importServiceMsg">Importing VCards</string>
+	<string name="exportServiceMsg">Exporting VCards</string>-->
+	
+	<string name="read_contact">Чтение контактов</string>
+
+	<string name="account">Аккаунт</string>
+	<string name="account_select">Выбор</string>
+	<string name="account_all">Все</string>
+	<string name="account_all_summary">Все аккаунты и контакты</string>
+	<string name="account_phone">Телефон</string>
+	<string name="account_refresh">Обновить</string>
+	
+	<string name="dialog_close">Закрыть</string>
+	
+	<string name="pref_catContact_title">Диалог контакта</string>
+	<string name="pref_catContact_summary">Настройка диалога контакта</string>
+	<string name="pref_autoDetectChangePhoto_title">Авто определение обновления фото</string>
+	<string name="pref_autoDetectChangePhoto_summary">Автоматически определять обновление фото</string>
+	<string name="pref_timeShowContact_title">Время отображения диалога контакта</string>
+	<string name="pref_timeShowContact_summary">Диалог отображается в течении</string>
+	<string name="pref_timeShowContact_post">сек.</string>
+	
+	<string name="pref_catContactsImport_title">Импорт Vcf</string>
+	<string name="pref_catContactsImport_summary">Настройка импорта Vcf</string>
+	<string name="pref_isReplaceExistingContactsImport_title">Замена данных контакта при импорте</string>
+	<string name="pref_isReplaceExistingContactsImport_summary">Заменять существующие данные контакта при импорте</string>
+	
+	<string name="pref_macros_catMacros_title">Макрос</string>
+	<string name="pref_macros_catMacros_summary">Настройки расписания</string>
+	<string name="pref_macros_isWork_title">Запуск макроса по времени</string>
+	<string name="pref_macros_isWork_summary">Разрешить запускать макрос по времени</string>
+	<string name="pref_macros_time_title">Время запуска макроса</string>
+	<string name="pref_macros_time_summarry">Макрос будет запущен в</string>
+	<string name="pref_macros_rep_title">Повторять макрос</string>
+	<string name="pref_macros_rep_summarry">Макрос будет запущен каждый день в указанное время</string>
+	<string name="pref_macros_name_title">Имя макроса</string>
+	<string name="pref_macros_name_summarry">Нет установленного макроса</string>
+	
+</resources>
